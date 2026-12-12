@@ -1,0 +1,6 @@
+{
+  "name": "FraudShield AI – Intelligent Fraud Detection & Transaction Alert Portal",
+  "description": "AI-powered financial fraud detection platform for monitoring transactions, calculating risk scores, managing fraud alerts, and analyzing customer risk profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
